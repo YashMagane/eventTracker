@@ -1,0 +1,270 @@
+{
+  "checkedAt": "2026-10-31T10:24:14.168Z",
+  "checkedAtLabel": "Sat 31 Oct, 10:24",
+  "today": "2026-10-31",
+  "driveStatus": "clear",
+  "driveMessage": "Fine to drive in",
+  "venues": [
+    {
+      "venueId": "stadium",
+      "label": "Wembley Stadium",
+      "status": "clear",
+      "events": []
+    },
+    {
+      "venueId": "arena",
+      "label": "OVO Arena",
+      "status": "event",
+      "events": [
+        {
+          "venueId": "arena",
+          "name": "Tamer Hosny",
+          "date": "2026-10-31",
+          "startTime": "18:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.ovoarena.co.uk/events/detail/tamer-hosny"
+        },
+        {
+          "venueId": "arena",
+          "name": "Synthony",
+          "date": "2026-11-01",
+          "startTime": "18:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.ovoarena.co.uk/events/detail/synthony"
+        }
+      ]
+    },
+    {
+      "venueId": "boxpark",
+      "label": "Boxpark",
+      "status": "event",
+      "events": [
+        {
+          "venueId": "boxpark",
+          "name": "Chelsea vs Man United Live Screening",
+          "date": "2026-10-31",
+          "startTime": "12:30",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/chelsea-vs-man-united-live-screening-tickets-1999787803152"
+        },
+        {
+          "venueId": "boxpark",
+          "name": "Raver Tots Halloween Party Wembley",
+          "date": "2026-11-01",
+          "startTime": "12:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/raver-tots-halloween-party-wembley-tickets-2003856796621"
+        },
+        {
+          "venueId": "boxpark",
+          "name": "Man United vs Roma | UEFA Champions League Live Screening",
+          "date": "2026-11-03",
+          "startTime": "20:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/man-united-vs-roma-uefa-champions-league-live-screening-tickets-1999547696988"
+        },
+        {
+          "venueId": "boxpark",
+          "name": "Barcelona vs Aston Villa | UEFA Champions League Live Screening",
+          "date": "2026-11-03",
+          "startTime": "20:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/barcelona-vs-aston-villa-uefa-champions-league-live-screening-tickets-1999547734099"
+        },
+        {
+          "venueId": "boxpark",
+          "name": "Fenerbahce vs Liverpool | UEFA Champions League Live Screening",
+          "date": "2026-11-04",
+          "startTime": "17:45",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/fenerbahce-vs-liverpool-uefa-champions-league-live-screening-tickets-1999547727078"
+        },
+        {
+          "venueId": "boxpark",
+          "name": "RUMBA LATINA UK - CUBAN SALSA CLASS & PARTY",
+          "date": "2026-11-04",
+          "startTime": "19:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/rumba-latina-uk-cuban-salsa-class-party-tickets-743504470887"
+        },
+        {
+          "venueId": "boxpark",
+          "name": "RB Leipzig vs Man City | UEFA Champions League Live Screening",
+          "date": "2026-11-04",
+          "startTime": "20:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/rb-leipzig-vs-man-city-uefa-champions-league-live-screening-tickets-1999547654862"
+        },
+        {
+          "venueId": "boxpark",
+          "name": "Slavia Prague vs Arsenal | UEFA Champions League Live Screening",
+          "date": "2026-11-04",
+          "startTime": "20:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/slavia-prague-vs-arsenal-uefa-champions-league-live-screening-tickets-1999547709024"
+        },
+        {
+          "venueId": "boxpark",
+          "name": "Sparta Prague vs Bournemouth | UEFA Europa League Live Screening",
+          "date": "2026-11-05",
+          "startTime": "17:45",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/sparta-prague-vs-bournemouth-uefa-europa-league-live-screening-tickets-2003547888669"
+        },
+        {
+          "venueId": "boxpark",
+          "name": "Crystal Palace vs Hoffenheim | UEFA Europa League Live Screening",
+          "date": "2026-11-05",
+          "startTime": "17:45",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/crystal-palace-vs-hoffenheim-uefa-europa-league-live-screening-tickets-2003547921768"
+        }
+      ]
+    }
+  ],
+  "week": [
+    {
+      "date": "2026-10-31",
+      "label": "Today",
+      "driveStatus": "clear",
+      "events": [
+        {
+          "venueId": "boxpark",
+          "name": "Chelsea vs Man United Live Screening",
+          "date": "2026-10-31",
+          "startTime": "12:30",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/chelsea-vs-man-united-live-screening-tickets-1999787803152"
+        },
+        {
+          "venueId": "arena",
+          "name": "Tamer Hosny",
+          "date": "2026-10-31",
+          "startTime": "18:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.ovoarena.co.uk/events/detail/tamer-hosny"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-01",
+      "label": "Tomorrow",
+      "driveStatus": "clear",
+      "events": [
+        {
+          "venueId": "boxpark",
+          "name": "Raver Tots Halloween Party Wembley",
+          "date": "2026-11-01",
+          "startTime": "12:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/raver-tots-halloween-party-wembley-tickets-2003856796621"
+        },
+        {
+          "venueId": "arena",
+          "name": "Synthony",
+          "date": "2026-11-01",
+          "startTime": "18:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.ovoarena.co.uk/events/detail/synthony"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-02",
+      "label": "Mon 2 Nov",
+      "driveStatus": "clear",
+      "events": []
+    },
+    {
+      "date": "2026-11-03",
+      "label": "Tue 3 Nov",
+      "driveStatus": "clear",
+      "events": [
+        {
+          "venueId": "boxpark",
+          "name": "Man United vs Roma | UEFA Champions League Live Screening",
+          "date": "2026-11-03",
+          "startTime": "20:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/man-united-vs-roma-uefa-champions-league-live-screening-tickets-1999547696988"
+        },
+        {
+          "venueId": "boxpark",
+          "name": "Barcelona vs Aston Villa | UEFA Champions League Live Screening",
+          "date": "2026-11-03",
+          "startTime": "20:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/barcelona-vs-aston-villa-uefa-champions-league-live-screening-tickets-1999547734099"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-04",
+      "label": "Wed 4 Nov",
+      "driveStatus": "clear",
+      "events": [
+        {
+          "venueId": "boxpark",
+          "name": "Fenerbahce vs Liverpool | UEFA Champions League Live Screening",
+          "date": "2026-11-04",
+          "startTime": "17:45",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/fenerbahce-vs-liverpool-uefa-champions-league-live-screening-tickets-1999547727078"
+        },
+        {
+          "venueId": "boxpark",
+          "name": "RUMBA LATINA UK - CUBAN SALSA CLASS & PARTY",
+          "date": "2026-11-04",
+          "startTime": "19:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/rumba-latina-uk-cuban-salsa-class-party-tickets-743504470887"
+        },
+        {
+          "venueId": "boxpark",
+          "name": "RB Leipzig vs Man City | UEFA Champions League Live Screening",
+          "date": "2026-11-04",
+          "startTime": "20:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/rb-leipzig-vs-man-city-uefa-champions-league-live-screening-tickets-1999547654862"
+        },
+        {
+          "venueId": "boxpark",
+          "name": "Slavia Prague vs Arsenal | UEFA Champions League Live Screening",
+          "date": "2026-11-04",
+          "startTime": "20:00",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/slavia-prague-vs-arsenal-uefa-champions-league-live-screening-tickets-1999547709024"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-05",
+      "label": "Thu 5 Nov",
+      "driveStatus": "clear",
+      "events": [
+        {
+          "venueId": "boxpark",
+          "name": "Sparta Prague vs Bournemouth | UEFA Europa League Live Screening",
+          "date": "2026-11-05",
+          "startTime": "17:45",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/sparta-prague-vs-bournemouth-uefa-europa-league-live-screening-tickets-2003547888669"
+        },
+        {
+          "venueId": "boxpark",
+          "name": "Crystal Palace vs Hoffenheim | UEFA Europa League Live Screening",
+          "date": "2026-11-05",
+          "startTime": "17:45",
+          "affectsDrive": false,
+          "sourceUrl": "https://www.eventbrite.co.uk/e/crystal-palace-vs-hoffenheim-uefa-europa-league-live-screening-tickets-2003547921768"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-06",
+      "label": "Fri 6 Nov",
+      "driveStatus": "clear",
+      "events": []
+    }
+  ]
+}
