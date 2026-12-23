@@ -37,3 +37,4 @@ npm run build
 1. Deploy to a public HTTPS host (for example Vercel).
 2. Open the site in Safari (iPhone) or Chrome (Android).
 3. Use **Add to Home Screen**.
+4. 
